@@ -2,6 +2,10 @@
 
 This repository verifies the example in *Quasisymmetric MHD equilibria with nested flux surfaces are axisymmetric*. The magnetic axis is a closed, embedded, nonplanar curve with three field periods. The magnetic field and pressure satisfy the near-axis equations through third order. The calculation concerns Taylor coefficients and makes no claim of an exact equilibrium at positive radius.
 
+![Top and side views of the threefold magnetic axis beside a third-order flux surface shaded purple to yellow by field strength.](third-order.png)
+
+**(a)** The three markers on the magnetic axis are equally spaced in arclength. **(b)** The third-order approximation to the flux surface at $r=0.10$, colored by $|\mathbf B|/B_0$.
+
 ## Run the verification
 
 From this directory, with Python 3.12 and pip, run
